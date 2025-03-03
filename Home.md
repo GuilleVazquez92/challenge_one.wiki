@@ -52,4 +52,4 @@ Para probar la API con Postman:
 
 ## Notas adicionales
 
-
+Se incluye un dump de la base de datos dentro del repositorio por si sea necesario su uso
