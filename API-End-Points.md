@@ -36,6 +36,7 @@
 
 - isbn debe ser único para cada libro.
 - Los endpoints de actualización (PUT) requieren todos los campos para actualizar correctamente.
+- Cuando se elimina un registro de autor, automáticamente elimina los registros de libros que tiene como author_id el autor eliminado 
 ---
 
 📌 **Notas:**
