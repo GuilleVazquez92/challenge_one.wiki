@@ -4,7 +4,7 @@
 
 | Método | Ruta          | Descripción | Campos Requeridos |
 |--------|--------------|-------------|-------------------|
-| POST   | `/api/register` | Registra un nuevo usuario | `name` (string), `email` (string), `password` (string), `password_confirmation` (string) |
+| POST   | `/api/register` | Registra un nuevo usuario | `name` (string), `email` (string), `password` (string) |
 | POST   | `/api/login`    | Inicia sesión y devuelve un token | `email` (string), `password` (string) |
 | POST   | `/api/v1/logout` | Cierra sesión (requiere autenticación) | - |
 
