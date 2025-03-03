@@ -17,7 +17,7 @@ filters[created_at] | date | Filtra libros creados en una fecha específica (for
 
 
 <p>📌 <strong>Ejemplo de uso:</strong></p>
-<pre><code>GET /api/v1/books?filters[author_id]=3&amp;filters[created_at]=2024-01-01&amp;sortBy=title&amp;order=desc&amp;per_page=10&amp;page=2
+<pre><code>GET /api/v1/books?filters[author_id]=3&amp;filters[created_at]=2024-01-01&amp;sortBy=title&amp;order=desc&amp;perPage=10&amp;page=2
 </code></pre>
 <p>📌 <strong>Descripción:</strong></p>
 <ul>
