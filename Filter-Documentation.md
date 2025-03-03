@@ -11,7 +11,7 @@
 Parámetro | Tipo | Descripción
 -- | -- | --
 filters[title] | string | Filtra libros por título (coincidencia exacta o parcial)
-filters[isbn] | string | Filtra libros por número ISBN
+filters[isbn] | integer | Filtra libros por número ISBN
 filters[author_id] | integer | Filtra libros por el ID del autor
 filters[created_at] | date | Filtra libros creados en una fecha específica (formato YYYY-MM-DD)
 
