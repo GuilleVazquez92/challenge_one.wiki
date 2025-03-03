@@ -34,8 +34,8 @@
 |--------|--------------|-------------|
 | -      | Cualquier otra ruta | Retorna un error 404 si la ruta no existe |
 
-isbn debe ser único para cada libro.
-Los endpoints de actualización (PUT) requieren todos los campos para actualizar correctamente.
+- isbn debe ser único para cada libro.
+- Los endpoints de actualización (PUT) requieren todos los campos para actualizar correctamente.
 ---
 
 📌 **Notas:**
