@@ -29,8 +29,8 @@ filters[created_at] | date | Filtra libros creados en una fecha específica (for
 <p>🔹 <strong>Notas:</strong></p>
 <ul>
 <li>Se pueden combinar múltiples filtros dentro de <code inline="">filters[]</code>.</li>
-<li>Si no se especifica <code inline="">sort_by</code> o <code inline="">order</code>, el orden por defecto es <code inline="">created_at</code> en <code inline="">desc</code>.</li>
-<li>La paginación (<code inline="">per_page</code>, <code inline="">page</code>), orden (<code inline="">sort_by</code>) y dirección (<code inline="">order</code>) no requieren <code inline="">filters[]</code>.</li>
+<li>Si no se especifica <code inline="">sortBy</code> o <code inline="">order</code>, el orden por defecto es <code inline="">id</code> en <code inline="">asc</code>.</li>
+<li>La paginación (<code inline="">perPage</code>, <code inline="">page</code>), orden (<code inline="">sort_by</code>) y dirección (<code inline="">order</code>) no requieren <code inline="">filters[]</code>.</li>
 </ul>
 <hr>
 <p>Esto ya está listo para la wiki de tu API. Si necesitas más ajustes, dime y lo adaptamos. 🚀</p></body></html><!--EndFragment-->
