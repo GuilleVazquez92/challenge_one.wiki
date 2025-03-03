@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Aquí tienes la documentación de los filtros actualizada según tu estructura, donde los filtros deben ir dentro de un array <code inline="">filters[]</code>, mientras que la paginación, orden y ordenamiento pueden ir de manera independiente.</p>
+<!--StartFragment--><html><head></head><body><p>Aquí tienes la documentación de los filtros , donde los filtros deben ir dentro de un array <code inline="">filters[]</code>, mientras que la paginación, orden y ordenamiento pueden ir de manera independiente.</p>
 <hr>
 <h2> <strong>Filtros disponibles en los endpoints <code inline="">index</code></strong></h2>
 <p>Los endpoints <code inline="">GET /api/v1/authors</code> y <code inline="">GET /api/v1/books</code> permiten aplicar filtros dinámicos utilizando la palabra reservada <code inline="">filters[]</code>.</p>
