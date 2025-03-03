@@ -2,31 +2,31 @@
 
 ## Autenticación
 
-| Método | Ruta          | Descripción | Campos Requeridos |
-|--------|--------------|-------------|-------------------|
-| POST   | `/api/register` | Registra un nuevo usuario | `name` (string), `email` (string), `password` (string) |
-| POST   | `/api/login`    | Inicia sesión y devuelve un token | `email` (string), `password` (string) |
-| POST   | `/api/v1/logout` | Cierra sesión (requiere autenticación) | - |
+| Método | Ruta          | Descripción | Campos Requeridos | Requiere Autenticación |
+|--------|--------------|-------------|-------------------|------------------------|
+| POST   | `/api/register` | Registra un nuevo usuario | `name` (string), `email` (string), `password` (string) | No |
+| POST   | `/api/login`    | Inicia sesión y devuelve un token | `email` (string), `password` (string) | No |
+| POST   | `/api/v1/logout` | Cierra sesión (requiere autenticación) | - | Sí |
 
 ## Autores
 
-| Método | Ruta               | Descripción | Campos Requeridos |
-|--------|--------------------|-------------|-------------------|
-| GET    | `/api/v1/authors`  | Obtiene la lista de autores | - |
-| POST   | `/api/v1/authors`  | Crea un nuevo autor | `name` (string), `birthdate` (date), `nationality` (string) |
-| GET    | `/api/v1/authors/{id}` | Obtiene los detalles de un autor | - |
-| PUT    | `/api/v1/authors/{id}` | Actualiza un autor | `name` (string), `birthdate` (date), `nationality` (string) |
-| DELETE | `/api/v1/authors/{id}` | Elimina un autor | - |
+| Método | Ruta               | Descripción | Campos Requeridos | Requiere Autenticación |
+|--------|--------------------|-------------|-------------------|------------------------|
+| GET    | `/api/v1/authors`  | Obtiene la lista de autores | - | Sí |
+| POST   | `/api/v1/authors`  | Crea un nuevo autor | `name` (string), `birthdate` (date), `nationality` (string) | Sí |
+| GET    | `/api/v1/authors/{id}` | Obtiene los detalles de un autor | - | Sí |
+| PUT    | `/api/v1/authors/{id}` | Actualiza un autor | `name` (string), `birthdate` (date), `nationality` (string) | Sí |
+| DELETE | `/api/v1/authors/{id}` | Elimina un autor | - | Sí |
 
 ## Libros
 
-| Método | Ruta             | Descripción | Campos Requeridos |
-|--------|----------------|-------------|-------------------|
-| GET    | `/api/v1/books` | Obtiene la lista de libros | - |
-| POST   | `/api/v1/books` | Crea un nuevo libro | `title` (string), `isbn` (string único), `author_id` (integer) |
-| GET    | `/api/v1/books/{id}` | Obtiene los detalles de un libro | - |
-| PUT    | `/api/v1/books/{id}` | Actualiza un libro | `title` (string), `isbn` (string único), `author_id` (integer) |
-| DELETE | `/api/v1/books/{id}` | Elimina un libro | - |
+| Método | Ruta             | Descripción | Campos Requeridos | Requiere Autenticación |
+|--------|----------------|-------------|-------------------|------------------------|
+| GET    | `/api/v1/books` | Obtiene la lista de libros | - | Sí |
+| POST   | `/api/v1/books` | Crea un nuevo libro | `title` (string), `isbn` (string único), `author_id` (integer) | Sí |
+| GET    | `/api/v1/books/{id}` | Obtiene los detalles de un libro | - | Sí |
+| PUT    | `/api/v1/books/{id}` | Actualiza un libro | `title` (string), `isbn` (string único), `author_id` (integer) | Sí |
+| DELETE | `/api/v1/books/{id}` | Elimina un libro | - | Sí |
 
 ## Manejo de Errores
 
